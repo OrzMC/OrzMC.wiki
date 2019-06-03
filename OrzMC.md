@@ -2,5 +2,8 @@
 
 功能测试主要在Mac平台上进行，工具需要依赖JDK环境。
 
-[BMCL API](https://bmclapidoc.bangbang93.com/)
+因为服务器是国外的, 下载游戏文件可能很慢, 考虑使用国内镜像服务加速下载速度:
+- [BMCL API](https://bmclapidoc.bangbang93.com/)
 
+制作资源包时,有时需要查看原版客户端的资源包文件有哪些,可以使用: `jar -xf 1.14.2.jar`命令来解压客户端文件,提取
+`assets`目录来进行修改, 之后再把`assets`目录下的所有文件打包成资源包发布即可 
