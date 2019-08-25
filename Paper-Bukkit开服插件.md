@@ -1,2 +1,64 @@
+# 服务器添加插件
 
-- [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
+- 插件下载地址：[Bukkit Plugins](https://dev.bukkit.org/bukkit-plugins)
+
+## 服务器正在使用的插件
+
+1. 离线模式登录插件
+    - [LoginSecurity](https://github.com/lenis0012/LoginSecurity-2/releases)：用来处理离线模式下的用户登录
+
+2. 权限管理插件
+    - [LuckPerms](https://luckperms.github.io)
+    - [LuckPerms Doc](https://github.com/lucko/LuckPerms/wiki)
+
+3. 快速回家插件
+    - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
+
+4. 皮肤定制插件
+    - [SkinsRestorerX Repo](https://github.com/SkinsRestorer/SkinsRestorerX)
+    - [.skin皮肤文件生成器网站](https://riflowth.github.io/SkinFile-Generator/): 上传你所使用的皮肤文件，处理后获得SkinsRestorerX需要的.skin格式的文件，命名规则为`jokerhub_username`，然后手动放入插件的`Skins`目录下面
+    - [皮肤管理系统](https://github.com/riflowth/SkinSystem/): 皮肤上传服务器, 可以让玩家自己上传皮肤到服务器上面
+
+5. Web端地图插件
+    - [dynmap](https://dev.bukkit.org/projects/dynmap)
+    - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
+
+6. 服务器性能调优插件
+    - [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
+
+## 其它优秀插件
+
+- [一组优秀的插件](http://enginehub.org)
+- [Vault](https://github.com/milkbowl/Vault)
+- [Essentials](https://github.com/EssentialsX/Essentials)
+
+由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
+
+## 插件使用和配置说明
+
+### LoginSecurity
+
+#### op权限指令
+
+使用`/lac`移除密码并重新载入游戏
+
+#### 一般用户指令
+
+使用`/register <password>` 注册用户密码
+
+使用`/changepass <old> <new>` 变更用户密码
+
+使用`/login <password>` 命令可以登录
+
+使用`/logout` 可以登出
+
+
+### SkinsRestorerX + SkinSystem 定制角色皮肤
+
+安装SkinSystem按照脚本`scripts/skin_system/ubuntu_nginx_skin_system`，先使用`sudo`权限执行，安装必要的软件和配置`mysql`数据库。之后，把`nginx`配置文件拷到目录`/etc/nginx/conf.d/`下面，并替换`fastcgi_pass unix:/run/php/php7.2-fpm.sock;`中的路径为`php-fpm`配置文件(`/etc/php/7.2/fpm/pool.d/www.conf`)中指定`listen`指定的路径。重启nginx服务，并访问`8001`端口。
+
+如果皮肤上传界面不能使用，提示`504`错误，可以尝试重启`php-fpm`服务解决:
+
+```bash
+sudo systemctl restart php7.2-fpm.service
+```
