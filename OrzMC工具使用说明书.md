@@ -5,18 +5,19 @@
 ```bash
 $ pip install orzmc
 ```
-execute `orzmc -h` in shell to check the help info about this python `CLI` tool
+在`Shell`中执行命令: `orzmc -h` 查看该工具的帮助信息
 
 ## OrzMC的能力 
 
-- Run Minecraft Client Downloaded From Mojang Office API
-- Deploy Minecraft Server on your own Clound Manchine
-- Backup world for your minecraft server
-- ForceUpgrade your world from old version to newer
+- 使用`Mojang`官方的API下载客户端及相关资源文件并启动Minecraft客户端
+- 在`Ubuntu`云服务器上部署你的私人服务器
+- 备份私人服务器的地图文件
+- 使用`Bukkit`服务端的`ForceUpgrade`选项启动，把低版本的世界地图更新到高版本的世界地图
 
 ### 运行客户端
 
 #### 运行纯净版客户端（交互模式）
+
 ```bash
 $ pip install orzmc
 $ orzmc
@@ -26,7 +27,7 @@ $ orzmc
 
 ```bash
 $ pip install orzmc
-$ orzmc -v 1.14.2 -u player_name
+$ orzmc -v 1.14.4 -u player_name
 ```
 
 #### 运行forge客户端
@@ -40,7 +41,7 @@ $ orzmc -t forge
 
 #### 使用默认设置部署纯净服
 
-default set jvm initial memory alloc `512M`, and max memory alloc `2G`
+默认设置`JVM`的初始内存为`512M`，最大内存为`2G`
 
 ```bash
 $ pip install orzmc
@@ -49,9 +50,11 @@ $ orzmc -s
 
 #### 部署服务端并指定JVM内存分配策略
 
+使用选项手动指定分配给`JVM`的初始内存(`-m`)和最大内存(`-x`)值
+
 ```bash
 $ pip install orzmc
-$ orzmc -s -m 512M -x 2G -v 1.14.2
+$ orzmc -s -m 512M -x 2G -v 1.14.4
 ```
 
 #### 使用`-t`选项部署`Spigot`/`Forge`服务端
