@@ -5,9 +5,12 @@
 ## 服务器正在使用的插件
 
 1. 离线模式登录插件
+
     - [LoginSecurity](https://github.com/lenis0012/LoginSecurity-2/releases)：用来处理离线模式下的用户登录
+    - [LoginSecurity Wiki](https://github.com/lenis0012/LoginSecurity-2/wiki/Commands)
 
 2. 权限管理插件
+
     - [LuckPerms](https://luckperms.github.io)
     - [LuckPerms Doc](https://github.com/lucko/LuckPerms/wiki)
 
@@ -31,6 +34,7 @@
 - [一组优秀的插件](http://enginehub.org)
 - [Vault](https://github.com/milkbowl/Vault)
 - [Essentials](https://github.com/EssentialsX/Essentials)
+- [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
 
 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
 
