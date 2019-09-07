@@ -1,0 +1,13 @@
+
+下载Forge - [官网](https://files.minecraftforge.net/)
+
+运行命令: `java -jar forge-*.jar --installServer
+
+把mod加入到`mods`文件夹下，包括`SpongeForge.jar`
+
+- [暮色森林](https://github.com/TeamTwilight/twilightforest)
+
+启动服务器
+```
+java -jar forge-*.jar
+```
