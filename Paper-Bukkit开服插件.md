@@ -29,6 +29,9 @@
 6. 服务器性能调优插件
     - [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
 
+7. TabList插件
+    - [AnimatedTabList](https://www.curseforge.com/minecraft/bukkit-plugins/animated-tab-tablist)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
