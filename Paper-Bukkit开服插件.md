@@ -27,6 +27,7 @@
     - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
 
 6. 服务器性能调优插件
+    - [LaggRemover](https://www.curseforge.com/minecraft/bukkit-plugins/laggremover)
     - [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
 
 7. TabList插件
