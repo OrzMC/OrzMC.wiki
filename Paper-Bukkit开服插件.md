@@ -34,6 +34,13 @@
     - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
     - [AnimatedTabList](https://www.curseforge.com/minecraft/bukkit-plugins/animated-tab-tablist)
 
+8. 地图管理
+    - [LobbyAPI](https://dev.bukkit.org/projects/lobbyapi)
+    - [Multiverse Core 2](https://dev.bukkit.org/projects/multiverse-core)
+
+9. 插件管理
+    - [PlugMan](https://dev.bukkit.org/projects/plugman)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
