@@ -1,4 +1,4 @@
-一个具有在Ubuntu上部署`Minecraft`个人私服和启动`Minecraft`客户端功能的`Python`命令行工具
+一个具有在`Ubuntu/Mac`上部署`Minecraft`个人私服和启动`Minecraft`客户端功能的`Python`命令行工具
 
 支持的Python版本: `>=2.7, <4`
 
