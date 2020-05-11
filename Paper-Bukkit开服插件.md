@@ -41,6 +41,9 @@
 9. 插件管理
     - [PlugMan](https://dev.bukkit.org/projects/plugman)
 
+10. 开发Kotlin插件依赖插件(KotlinLoader)
+    - [KotlinLoader](https://github.com/steenooo/KotlinLoader)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
@@ -67,7 +70,6 @@
 使用`/login <password>` 命令可以登录
 
 使用`/logout` 可以登出
-
 
 ### SkinsRestorerX + SkinSystem 定制角色皮肤
 
