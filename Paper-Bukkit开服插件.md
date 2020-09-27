@@ -24,6 +24,7 @@
 
 5. Web端地图插件
     - [dynmap](https://dev.bukkit.org/projects/dynmap)
+    - [dynmap github](https://github.com/webbukkit/dynmap/releases)
     - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
 
 6. 服务器性能调优插件
