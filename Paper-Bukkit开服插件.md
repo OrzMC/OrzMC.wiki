@@ -17,6 +17,8 @@
 
 3. 快速回家插件
     - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
+    - [GetMeHome Git Repo](https://github.com/chuushi/GetMeHome/tags)
+    - [GetMeHome Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)
 
 4. 皮肤定制插件
     - [SkinsRestorerX Repo](https://github.com/SkinsRestorer/SkinsRestorerX)
