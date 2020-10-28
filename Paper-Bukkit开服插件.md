@@ -56,6 +56,10 @@
     - [Vesisika](https://vesisika.app/)
     - [Vesisika Bukkit Page](https://dev.bukkit.org/projects/vesisika)
 
+13. Holographic Displays
+    - [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)
+    - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
+    - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
 
 ## 其它优秀插件
 
