@@ -48,6 +48,10 @@
 11. PowerCamera服务器录相
    - [PowerCamera](https://svenar.nl/powercamera/)
 
+12. Vesisika移动端管理插件
+   - [Vesisika](https://vesisika.app/)
+
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
