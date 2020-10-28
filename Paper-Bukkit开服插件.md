@@ -13,6 +13,7 @@
 
     - [LuckPerms](https://luckperms.github.io)
     - [LuckPerms Doc](https://github.com/lucko/LuckPerms/wiki)
+    - [LuckPerms HomePage](https://luckperms.net/)
 
 3. 快速回家插件
     - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
