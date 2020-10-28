@@ -54,6 +54,7 @@
 
 12. Vesisika移动端管理插件
     - [Vesisika](https://vesisika.app/)
+    - [Vesisika Bukkit Page](https://dev.bukkit.org/projects/vesisika)
 
 
 ## 其它优秀插件
