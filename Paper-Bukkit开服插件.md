@@ -45,6 +45,9 @@
 10. 开发Kotlin插件依赖插件(KotlinLoader)
     - [KotlinLoader](https://github.com/steenooo/KotlinLoader)
 
+11. PowerCamera服务器录相
+   - [PowerCamera](https://svenar.nl/powercamera/)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
