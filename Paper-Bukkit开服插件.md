@@ -49,10 +49,11 @@
     - [KotlinLoader](https://github.com/steenooo/KotlinLoader)
 
 11. PowerCamera服务器录相
-   - [PowerCamera](https://svenar.nl/powercamera/)
+    - [PowerCamera](https://svenar.nl/powercamera/)
+    - [PowerCamera Git Repo](https://github.com/svenar-nl/PowerCamera)
 
 12. Vesisika移动端管理插件
-   - [Vesisika](https://vesisika.app/)
+    - [Vesisika](https://vesisika.app/)
 
 
 ## 其它优秀插件
