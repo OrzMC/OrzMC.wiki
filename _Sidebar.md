@@ -18,6 +18,7 @@
 - [Paper-Bukkit开服插件](Paper-Bukkit开服插件)
 - [Minecraft模组Forge服务器开服指南](Minecraft模组Forge服务器开服指南)
 - [基岩版服务器部署](基岩版服务器部署)
+- [服主日常管理]()
 
 ## 服务端插件开发
 
