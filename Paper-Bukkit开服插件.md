@@ -53,7 +53,7 @@
     - [PowerCamera Git Repo](https://github.com/svenar-nl/PowerCamera)
 
 12. BackOnDeath死亡后快速回到死亡地点插件
-    - [BackOnDeath](https://vesisika.app/)
+    - [BackOnDeath]()
     - [BackOnDeath Bukkit Page](https://dev.bukkit.org/projects/back-ondeath)
 
 13. DeadChest死亡后物品放入箱子
