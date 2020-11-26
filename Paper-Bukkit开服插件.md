@@ -52,11 +52,15 @@
     - [PowerCamera](https://svenar.nl/powercamera/)
     - [PowerCamera Git Repo](https://github.com/svenar-nl/PowerCamera)
 
-12. Vesisika移动端管理插件
-    - [Vesisika](https://vesisika.app/)
-    - [Vesisika Bukkit Page](https://dev.bukkit.org/projects/vesisika)
+12. BackOnDeath死亡后快速回到死亡地点插件
+    - [BackOnDeath](https://vesisika.app/)
+    - [BackOnDeath Bukkit Page](https://dev.bukkit.org/projects/back-ondeath)
 
-13. Holographic Displays
+13. DeadChest死亡后物品放入箱子
+    - [DeadChest]()
+    - [DeadChest Bukkit Page](https://dev.bukkit.org/projects/dead-chest/files)
+
+14. Holographic Displays
     - [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)
     - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
     - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
