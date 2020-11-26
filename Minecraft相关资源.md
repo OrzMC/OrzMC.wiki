@@ -11,6 +11,7 @@
 - [Minecraft 官方Wiki](https://minecraft.gamepedia.com/Minecraft_Wiki)
 - [Minecraft 微软官方](https://www.minecraft.net/zh-hans/)
 - [Minecraft 网易官方](http://mc.163.com)
+- [Minecraft 协议百科](https://wiki.vg/)
 - [Query协议](https://wiki.vg/Query)
 - [RCON协议](https://wiki.vg/RCON)
 - [Server List Ping协议](https://wiki.vg/Server_List_Ping)
