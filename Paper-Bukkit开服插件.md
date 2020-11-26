@@ -1,6 +1,7 @@
 # 服务器添加插件
 
 - 插件下载地址：[Bukkit Plugins](https://dev.bukkit.org/bukkit-plugins)
+- [插件使用百科](https://mineplugin.org/WorldGuard)
 
 ## 服务器正在使用的插件
 
