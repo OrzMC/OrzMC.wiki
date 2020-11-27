@@ -66,6 +66,9 @@
     - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
     - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
 
+15. 服务端玩家领地保护
+    - [Grief Prevention Bukkit Page](https://dev.bukkit.org/projects/grief-prevention)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
