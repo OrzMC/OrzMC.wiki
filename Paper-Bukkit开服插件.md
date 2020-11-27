@@ -108,3 +108,17 @@ sudo systemctl restart php7.2-fpm.service
 1. 把两边的`mysql`服务都停止下来：`sudo service mysql stop`
 2. 使用`root`帐号登录服务器，并把`/var/lib/mysql/skinsrestorer/`下的`Players.*`和`Skins.*`共四个文件传转到另一个服务器的对应目录下面，也使用root帐号，传输使用: `scp Players.* Skins.* root@mc.jokerhub.cn:/var/lib/mysql/skinsrestorer`, 然后以
 root帐号登录目标服务器，修改这四个文件的组用户权限：`chown mysql:mysql Players.* Skins.*`, 最后启动目标服务器mysql服务：`service mysql start`
+
+
+### 使用WorldEdit+WorldGuard保护领域
+
+- 清空玩家自已的所有物品: `/clear <player name>`
+- 获取选择区域的木斧: `//wand`
+- 选中刚才获得的木斧，选择立方体区域对角线和一个顶点, 点击左键
+- 选择立方体区域对角线和另一个顶点, 点击左键
+- 扩展选中的区域最底部从基岩一直到天空最高处的立方体区域： `//expand vert`
+- 命名刚才选中的区域: `/rg create <region name>`， 这样就创建了一个区域
+- 为区域设置标记指定区域内允许什么，不允许什么: `/rg flags <region name>`, 可以点击选择是否允许
+- 为区域添加成员: `/rg addmember <region name> <user or user group name>`
+- 为区域添加所有人: `/rg addowner <region name> <user name>`
+- 区域可以嵌套
