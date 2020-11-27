@@ -66,6 +66,17 @@
     - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
     - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
 
+15. 服务端玩家领地保护
+    - [Grief Prevention Bukkit Page](https://dev.bukkit.org/projects/grief-prevention)
+
+16. ImageMap地图上显示图片插件
+    - [ImageMap Repo](https://github.com/SydMontague/ImageMaps)
+    - [ImageMap Bukkit Page](https://dev.bukkit.org/projects/imagemaps/files)
+
+17. 骑在龙背上飞行DragonTravel
+    - [DragonTravel Bukkit Page](https://dev.bukkit.org/projects/dragontravel)
+    - [DragonTravel Repo](https://github.com/Phiwa/DragonTravel)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
