@@ -1,7 +1,7 @@
 # 目录
 
-- [Home](Home)
-- [社区主页](http://minecraft.jokerhub.cn)
+- [Wiki主页](主页)
+- [Web主页](http://minecraft.jokerhub.cn)
 
 ## 客户端
 
