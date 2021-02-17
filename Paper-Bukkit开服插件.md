@@ -132,4 +132,7 @@ root帐号登录目标服务器，修改这四个文件的组用户权限：`cho
 - 为区域设置标记指定区域内允许什么，不允许什么: `/rg flags <region name>`, 可以点击选择是否允许
 - 为区域添加成员: `/rg addmember <region name> <user or user group name>`
 - 为区域添加所有人: `/rg addowner <region name> <user name>`
+- 查看区域信息: `/rg info <region name>`
+- 设置子区域: `/rg setparent <child region name> <parent region name>`
 - 区域可以嵌套
+
