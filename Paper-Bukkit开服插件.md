@@ -116,10 +116,7 @@ sudo systemctl restart php7.2-fpm.service
 
 #### 将mysql中的皮肤数据从一个服务器迁移到另一个服务器
 
-1. 把两边的`mysql`服务都停止下来：`sudo service mysql stop`
-2. 使用`root`帐号登录服务器，并把`/var/lib/mysql/skinsrestorer/`下的`Players.*`和`Skins.*`共四个文件传转到另一个服务器的对应目录下面，也使用root帐号，传输使用: `scp Players.* Skins.* root@mc.jokerhub.cn:/var/lib/mysql/skinsrestorer`, 然后以
-root帐号登录目标服务器，修改这四个文件的组用户权限：`chown mysql:mysql Players.* Skins.*`, 最后启动目标服务器mysql服务：`service mysql start`
-
+使用`mysqlduml`命令进行数据库迁移，更加方便。
 
 ### 使用WorldEdit+WorldGuard保护领域
 
