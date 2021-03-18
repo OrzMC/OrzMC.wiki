@@ -8,6 +8,9 @@ $ unzip bedrock-server-1.16.210.06.zip -d [target_dir]
 $ LD_LIBRARY_PATH=. 
 $ ./bedrock_server
 ```
+ubuntu下查看端口打开情况：`$ lsof -i:19132`
+
+服务器安全规则打开UDP协议对应端口
 
 服务端端口: 
 
