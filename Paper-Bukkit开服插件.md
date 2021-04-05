@@ -77,6 +77,11 @@
     - [DragonTravel Bukkit Page](https://dev.bukkit.org/projects/dragontravel)
     - [DragonTravel Repo](https://github.com/Phiwa/DragonTravel)
 
+18. GeyserMC 从基岩版客户端联机到Java版服务器插件
+    - [WebSite](https://geysermc.org)
+    - [Setup Tutorial](https://github.com/GeyserMC/Geyser/wiki/Setup)
+    - [Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
