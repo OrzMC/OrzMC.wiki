@@ -82,6 +82,10 @@
     - [Setup Tutorial](https://github.com/GeyserMC/Geyser/wiki/Setup)
     - [Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)
 
+19. 3D高清地图插件
+    - [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)
+    - [BlueMap Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)
+
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
