@@ -5,7 +5,7 @@
 - [Sponge](https://www.spongepowered.org)
 - [Minecraft Forge](https://files.minecraftforge.net)
 - [Optifine](https://www.optifine.net/home)
-- [CurseForge](https://minecraft.curseforge.com)(最新版的相关资源下载的最好的地方)
+- [CurseForge](https://www.curseforge.com/minecraft/modpacks)(最新版的相关资源下载的最好的地方)
 - [Minecraft 中文资源站](http://www.minecraftxz.com)(老旧版的资源下载站，不需要翻墙)
 - [Minecraft 中文百科](https://minecraft-zh.gamepedia.com/Minecraft_Wiki)
 - [Minecraft 官方Wiki](https://minecraft.gamepedia.com/Minecraft_Wiki)
