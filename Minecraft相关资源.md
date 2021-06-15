@@ -14,6 +14,7 @@
 - [Minecraft 协议百科](https://wiki.vg/)
 - [Query协议](https://wiki.vg/Query)
 - [RCON协议](https://wiki.vg/RCON)
+- [MC三方Wiki](https://wiki.vg/Main_Page)
 - [Server List Ping协议](https://wiki.vg/Server_List_Ping)
 - [Minecraft官方Bug报告和查询](https://bugs.mojang.com/projects)
 - [Minecraft通过皮肤生成墙纸网站](http://minecraft.novaskin.me/wallpapers/mobile)
