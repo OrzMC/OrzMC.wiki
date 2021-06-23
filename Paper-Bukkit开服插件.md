@@ -142,3 +142,7 @@ sudo systemctl restart php7.2-fpm.service
 - 设置子区域: `/rg setparent <child region name> <parent region name>`
 - 区域可以嵌套
 
+### 服务器Web管理面板
+
+- [MCSManager](https://github.com/Suwings/MCSManager.git)
+
