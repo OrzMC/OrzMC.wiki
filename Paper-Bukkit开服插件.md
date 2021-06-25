@@ -26,7 +26,7 @@
     - [.skin皮肤文件生成器网站](https://riflowth.github.io/SkinFile-Generator/): 上传你所使用的皮肤文件，处理后获得SkinsRestorerX需要的.skin格式的文件，命名规则为`jokerhub_username`，然后手动放入插件的`Skins`目录下面
     - [皮肤管理系统](https://github.com/riflowth/SkinSystem/): 皮肤上传服务器, 可以让玩家自己上传皮肤到服务器上面
 
-5. Web端地图插件
+5. Web端地图插件(已切换为使用BlueMap插件)
     - [dynmap](https://dev.bukkit.org/projects/dynmap)
     - [dynmap github](https://github.com/webbukkit/dynmap/releases)
     - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
@@ -54,7 +54,6 @@
     - [PowerCamera Git Repo](https://github.com/svenar-nl/PowerCamera)
 
 12. BackOnDeath死亡后快速回到死亡地点插件
-    - [BackOnDeath]()
     - [BackOnDeath Bukkit Page](https://dev.bukkit.org/projects/back-ondeath)
 
 13. DeadChest死亡后物品放入箱子
