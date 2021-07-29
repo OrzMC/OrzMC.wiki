@@ -65,35 +65,32 @@
     - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
     - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
 
-15. 服务端玩家领地保护
-    - [Grief Prevention Bukkit Page](https://dev.bukkit.org/projects/grief-prevention)
-
-16. ImageMap地图上显示图片插件
+15. ImageMap地图上显示图片插件
     - [ImageMap Repo](https://github.com/SydMontague/ImageMaps)
     - [ImageMap Bukkit Page](https://dev.bukkit.org/projects/imagemaps/files)
 
-17. 骑在龙背上飞行DragonTravel
+16. 骑在龙背上飞行DragonTravel
     - [DragonTravel Bukkit Page](https://dev.bukkit.org/projects/dragontravel)
     - [DragonTravel Repo](https://github.com/Phiwa/DragonTravel)
 
-18. GeyserMC 从基岩版客户端联机到Java版服务器插件
+17. GeyserMC 从基岩版客户端联机到Java版服务器插件
     - [WebSite](https://geysermc.org)
     - [Setup Tutorial](https://github.com/GeyserMC/Geyser/wiki/Setup)
     - [Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)
 
-19. 3D高清地图插件
+18. 3D高清地图插件
     - [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)
     - [BlueMap Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)
     - [BlueMap Releases](https://github.com/BlueMap-Minecraft/BlueMap/releases)
 
-20. ViaBackwards插件，可使用旧版客户端启动器连接新版本服务端
+19. ViaBackwards插件，可使用旧版客户端启动器连接新版本服务端
     - [ViaBackwards Repo](https://github.com/ViaVersion/ViaBackwards)
     - [ViaBackwards Download](https://www.spigotmc.org/resources/viabackwards.27448/?__cf_chl_jschl_tk__=4c846d2bf0f72327f912d9273405f8b526a948c3-1626613481-0-AS07DKOkezt-pLw_V0m--OhJ_esnDjO-EzIoPP3dEHBNF17W6_a12cOg8n4CfVOecMYYIm0osN7SISWkxdGJQDQtAniiZDyMpYGfLgi8oetDfoMwakv2Pi-0NqzVdngPwBmhOly8VreG6Dpi1BZkRhHgJeAgyRnqZEOsJY-HFcYzTZDi2kFTHVDI95Lpyze4wp4K-oc7LFaivarg57NpuwzX8fZZqvt7UjheKgTtifJQsREcEEHqJhDycdrFfnANXILUWKWHQb1PoE7ahSfzsc9iVwGMFmbvg1PjcqATxNtg4XUajLgePwWlc3hAoUqn_hZqx5opMN2cXIiKMn52QCcBQTgd0CQ2nP_EnHyjZBl698z-OJRIqnkOAVEo-nVyO2hUs9mCMwQY8MQCT48w0cIAsuhmTd1jfNjYIDSl1QNg6ircF4RUneUAXwTmHtPuUw)
 
-21. WorldEdit 创世神工具
+20. WorldEdit 创世神工具
     - [WorldEdit Download](https://dev.bukkit.org/projects/worldedit/files)
 
-22. WorldGuard 领地保护
+21. WorldGuard 领地保护
     - 【World Guard Download](https://dev.bukkit.org/projects/worldguard/files)
 
 ## 其它优秀插件
