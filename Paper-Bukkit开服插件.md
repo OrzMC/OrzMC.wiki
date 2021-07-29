@@ -77,7 +77,8 @@
 18. 3D高清地图插件
     - [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)
     - [BlueMap Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)
-    - [BlueMap Releases](https://github.com/BlueMap-Minecraft/BlueMap/releases)
+    - [BlueMap Releases](https://github.com/BlueMap-Minecraft/BlueMap/..releases)
+    - core.conf中设置：`accept-download: true`
 
 19. ViaBackwards插件，可使用旧版客户端启动器连接新版本服务端
     - [依赖ViaVersion安装](https://www.spigotmc.org/resources/viaversion.19254/)
