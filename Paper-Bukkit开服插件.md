@@ -20,6 +20,7 @@
     - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
     - [GetMeHome Git Repo](https://github.com/chuushi/GetMeHome/tags)
     - [GetMeHome Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)
+    - [GetMeHome Releases](https://github.com/chuushi/GetMeHome/releases)
 
 4. 皮肤定制插件
     - [SkinsRestorerX Repo](https://github.com/SkinsRestorer/SkinsRestorerX)
