@@ -57,7 +57,6 @@
     - [BackOnDeath Bukkit Page](https://dev.bukkit.org/projects/back-ondeath)
 
 13. DeadChest死亡后物品放入箱子
-    - [DeadChest]()
     - [DeadChest Bukkit Page](https://dev.bukkit.org/projects/dead-chest/files)
 
 14. Holographic Displays
