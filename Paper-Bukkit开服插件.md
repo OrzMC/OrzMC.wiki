@@ -84,6 +84,7 @@
 19. 3D高清地图插件
     - [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)
     - [BlueMap Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)
+    - [BlueMap Releases](https://github.com/BlueMap-Minecraft/BlueMap/releases)
 
 20. ViaBackwards插件，可使用旧版客户端启动器连接新版本服务端
     - [ViaBackwards Repo](https://github.com/ViaVersion/ViaBackwards)
