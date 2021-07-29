@@ -32,10 +32,6 @@
     - [dynmap github](https://github.com/webbukkit/dynmap/releases)
     - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
 
-6. 服务器性能调优插件
-    - [LaggRemover](https://www.curseforge.com/minecraft/bukkit-plugins/laggremover)
-    - [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
-
 7. TabList插件
     - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
     - [AnimatedTabList](https://www.curseforge.com/minecraft/bukkit-plugins/animated-tab-tablist)
@@ -96,9 +92,6 @@
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
-- [Vault](https://github.com/milkbowl/Vault)
-- [Essentials](https://github.com/EssentialsX/Essentials)
-- [ClearLag](https://www.curseforge.com/minecraft/bukkit-plugins/clearlagg)
 
 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
 
