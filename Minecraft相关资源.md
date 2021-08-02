@@ -19,3 +19,4 @@
 - [Minecraft官方Bug报告和查询](https://bugs.mojang.com/projects)
 - [Minecraft通过皮肤生成墙纸网站](http://minecraft.novaskin.me/wallpapers/mobile)
 - [Minecraft中文论坛](https://www.mcbbs.net)
+- [OPQ群管机器人开发](https://docs.opqbot.com/guide/manual.html)
