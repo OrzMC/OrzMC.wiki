@@ -164,6 +164,7 @@ $ zcat 2021-07-31-1.log.gz | grep logged | cut -d ' ' -f 4 | cut -d '[' -f 1 | s
 - OPQ服务端口定为: `8200`
 - 域名为: `qqbot.jokerhub.cn`
 - Nginx 端口转发 `80/443` 至 `8200`
+- 二维码登录链接: https://qqbot.jokerhub.cn/v1/Login/GetQRcode
 
 ### 服务器Web管理面板(目前不适配本服务器，不采用)
 
