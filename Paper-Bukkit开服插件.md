@@ -141,7 +141,7 @@ sudo systemctl restart php7.2-fpm.service
 - 选中刚才获得的木斧，选择立方体区域对角线和一个顶点, 点击左键
 - 选择立方体区域对角线和另一个顶点, 点击左键
 - 扩展选中的区域最底部从基岩一直到天空最高处的立方体区域： `//expand vert`
-- 命名刚才选中的区域: `/rg create <region name>`， 这样就创建了一个区域
+- 命名刚才选中的区域: `/rg create <region name>`， 这样就创建了一个区域
 - 为区域设置标记指定区域内允许什么，不允许什么: `/rg flags <region name>`, 可以点击选择是否允许
 - 为区域添加成员: `/rg addmember <region name> <user or user group name>`
 - 为区域添加所有人: `/rg addowner <region name> <user name>`
