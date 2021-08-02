@@ -91,6 +91,11 @@
 21. WorldGuard 领地保护
     - 【World Guard Download](https://dev.bukkit.org/projects/worldguard/files)
 
+22. Residence 领地保护
+    - [Residence Home Page](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-17.11480/)
+    - [Residence Repo](https://github.com/Zrips/Residence)
+    - [Residence Download](https://zrips.net/Residence/)
+    - [依赖插件CMILib](https://www.spigotmc.org/resources/cmilib.87610/)
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
@@ -144,6 +149,14 @@ sudo systemctl restart php7.2-fpm.service
 - 设置子区域: `/rg setparent <child region name> <parent region name>`
 - 区域可以嵌套
 
+### 使用Residence进行领地保护
+
+
+### 查看指定日期记录服务器的玩家
+
+```bash
+$ zcat 2021-07-31-1.log.gz | grep logged | cut -d ' ' -f 4 | cut -d '[' -f 1 | sort | uniq
+```
 ### 服务器Web管理面板
 
 - [MCSManager](https://github.com/Suwings/MCSManager.git)
