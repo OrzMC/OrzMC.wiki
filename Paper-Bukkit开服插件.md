@@ -161,6 +161,7 @@ $ zcat 2021-07-31-1.log.gz | grep logged | cut -d ' ' -f 4 | cut -d '[' -f 1 | s
 ### 群管理机器人实现
 
 - [OPQ群管机器人开发](https://docs.opqbot.com/guide/manual.html)
+- [OPQ开发文档](https://docs.opqbot.com/guide/manual.html#申请-token)
 - OPQ服务端口定为: `8200`
 - 域名为: `qqbot.jokerhub.cn`
 - Nginx 端口转发 `80/443` 至 `8200`
