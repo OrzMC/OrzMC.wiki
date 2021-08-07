@@ -160,12 +160,11 @@ $ zcat 2021-07-31-1.log.gz | grep logged | cut -d ' ' -f 4 | cut -d '[' -f 1 | s
 
 ### 群管理机器人实现
 
-- [OPQ开发文档](https://docs.opqbot.com/guide/manual.html)
-- OPQ服务端口定为: `8200`
+- [go-cqhttp](https://github.com/Mrs4s/go-cqhttp.git)
+- [go-cqhttp API文档](https://docs.go-cqhttp.org/api/)
+- 服务端口定为: `8200`
 - 域名为: `qqbot.jokerhub.cn`
 - Nginx 端口转发 `80/443` 至 `8200`
-- 二维码登录链接: https://qqbot.jokerhub.cn/v1/Login/GetQRcode
-- 目前只能发送图片消息，文本消息无法发送，经实验不可用
 
 ### 服务器Web管理面板(目前不适配本服务器，不采用)
 
