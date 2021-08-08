@@ -143,6 +143,18 @@ sudo systemctl restart php7.2-fpm.service
 - Nginx 端口转发 `80/443` 至 `8200`
 - HTTP POST反向请求端口为: `8201`, 用来接收群消息事件
 - QQ群里可以使用`/list`命令手动查询在线玩家，玩家上下线服务器也会在群里自动通知
+- 如果qqbot由于风控原因无法发送和接收消息，可以尝试重新生新虚拟设备后，重新启动服务
+```
+ubuntu@i-5cb0pf56:~/qqbot$ tree . -L 1
+.
+├── config.yml
+├── data         # 删除文件夹
+├── device.json  # 删除文件
+├── logs         # 删除日志文件夹
+├── middlewares.filter
+├── session.token # 删除会话token文件
+└── start.sh
+```
 
 ### 服务器Web管理面板(目前不适配本服务器，不采用)
 
