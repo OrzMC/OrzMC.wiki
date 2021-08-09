@@ -96,6 +96,13 @@
     - [Residence Repo](https://github.com/Zrips/Residence)
     - [Residence Download](https://zrips.net/Residence/)
     - [依赖插件CMILib](https://www.spigotmc.org/resources/cmilib.87610/)
+
+23. EssentialsX 开服功能合集
+    - [EssentialsX wiki!](https://essentialsx.net/wiki/Home.html)
+    - [EssentialsX Download](https://essentialsx.net/downloads.html)
+    - [Vault](https://www.spigotmc.org/resources/vault.34315/)
+    - [Vault Repo](https://github.com/MilkBowl/Vault)
+    
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
