@@ -102,14 +102,13 @@
     - [EssentialsX Download](https://essentialsx.net/downloads.html)
     - [Vault](https://www.spigotmc.org/resources/vault.34315/)
     - [Vault Repo](https://github.com/MilkBowl/Vault)
-    
+    - 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
+    - 解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
 
 - WorldEdit配置文件中，有开启符号链接的选项，这样可以让区域保存到磁盘功能生效
-
-- 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
 
 ## 插件使用和配置说明
 
