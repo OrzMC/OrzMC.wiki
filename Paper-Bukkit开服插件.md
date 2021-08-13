@@ -9,15 +9,10 @@
 |[LoginSecurity](https://www.spigotmc.org/resources/loginsecurity.19362/)|[Repo](https://github.com/lenis0012/LoginSecurity-2)|[Wiki](https://github.com/lenis0012/LoginSecurity-2/wiki/Commands)|[Download](https://github.com/lenis0012/LoginSecurity-2/releases)|用户登录密码管理|
 |[LuckPerms](https://luckperms.net/)|[Repo](https://github.com/lucko/LuckPerms)|[Wiki](https://luckperms.net/wiki/Home)|[Download](https://luckperms.net/download)|用户权限管理|
 |[GetMeHome](https://dev.bukkit.org/projects/getmehome)|[Repo](https://github.com/chuushi/GetMeHome)|[Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)|[Download](https://github.com/chuushi/GetMeHome/releases)|快速回家|
+|[SkinsRestorerX]()|[Repo](https://github.com/SkinsRestorer/SkinsRestorerX)|[Wiki](https://github.com/SkinsRestorer/SkinsRestorerX/wiki)|[Download](https://github.com/SkinsRestorer/SkinsRestorerX/releases)|玩家皮肤定制，依赖: [皮肤管理系统](https://github.com/riflowth/SkinSystem/)，制作皮肤可以使用：[Skin皮肤文件生成器网站](https://riflowth.github.io/SkinFile-Generator/)|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-
-4. 皮肤定制插件
-    - [SkinsRestorerX Repo](https://github.com/SkinsRestorer/SkinsRestorerX)
-    - [.skin皮肤文件生成器网站](https://riflowth.github.io/SkinFile-Generator/): 上传你所使用的皮肤文件，处理后获得SkinsRestorerX需要的.skin格式的文件，命名规则为`jokerhub_username`，然后手动放入插件的`Skins`目录下面
-    - [皮肤管理系统](https://github.com/riflowth/SkinSystem/): 皮肤上传服务器, 可以让玩家自己上传皮肤到服务器上面
 
 5. Web端地图插件(已切换为使用BlueMap插件)
     - [dynmap](https://dev.bukkit.org/projects/dynmap)
