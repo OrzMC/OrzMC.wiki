@@ -4,17 +4,15 @@
 - [插件使用百科](https://mineplugin.org/WorldGuard)
 
 ## 服务器正在使用的插件
-
-1. 离线模式登录插件
-
-    - [LoginSecurity](https://github.com/lenis0012/LoginSecurity-2/releases)：用来处理离线模式下的用户登录
-    - [LoginSecurity Wiki](https://github.com/lenis0012/LoginSecurity-2/wiki/Commands)
-
-2. 权限管理插件
-
-    - [LuckPerms](https://luckperms.github.io)
-    - [LuckPerms Doc](https://github.com/lucko/LuckPerms/wiki)
-    - [LuckPerms HomePage](https://luckperms.net/)
+|插件名称|代码仓库|文档|下载地址|用途|
+|---|---|---|---|---|
+|[LoginSecurity](https://www.spigotmc.org/resources/loginsecurity.19362/)|[Repo](https://github.com/lenis0012/LoginSecurity-2)|[Wiki](https://github.com/lenis0012/LoginSecurity-2/wiki/Commands)|[Download](https://github.com/lenis0012/LoginSecurity-2/releases)|用户登录密码管理|
+|[LuckPerms](https://luckperms.net/)|[Repo](https://github.com/lucko/LuckPerms)|[Wiki](https://luckperms.net/wiki/Home)|[Download](https://luckperms.net/download)|用户权限管理|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 
 3. 快速回家插件
     - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
