@@ -10,14 +10,9 @@
 |[LuckPerms](https://luckperms.net/)|[Repo](https://github.com/lucko/LuckPerms)|[Wiki](https://luckperms.net/wiki/Home)|[Download](https://luckperms.net/download)|用户权限管理|
 |[GetMeHome](https://dev.bukkit.org/projects/getmehome)|[Repo](https://github.com/chuushi/GetMeHome)|[Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)|[Download](https://github.com/chuushi/GetMeHome/releases)|快速回家|
 |[SkinsRestorerX]()|[Repo](https://github.com/SkinsRestorer/SkinsRestorerX)|[Wiki](https://github.com/SkinsRestorer/SkinsRestorerX/wiki)|[Download](https://github.com/SkinsRestorer/SkinsRestorerX/releases)|玩家皮肤定制，依赖: [皮肤管理系统](https://github.com/riflowth/SkinSystem/)，制作皮肤可以使用：[Skin皮肤文件生成器网站](https://riflowth.github.io/SkinFile-Generator/)|
+|[Dynmap](https://dev.bukkit.org/projects/dynmap)|[Repo](https://github.com/webbukkit/dynmap)|[Wiki](https://github.com/webbukkit/dynmap/wiki/Commands)|[Download](https://github.com/webbukkit/dynmap/releases)|Web端地图插件|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-
-5. Web端地图插件(已切换为使用BlueMap插件)
-    - [dynmap](https://dev.bukkit.org/projects/dynmap)
-    - [dynmap github](https://github.com/webbukkit/dynmap/releases)
-    - [dynmap Doc](https://github.com/webbukkit/dynmap/wiki/Commands)
 
 7. TabList插件
     - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
