@@ -24,38 +24,27 @@
 |[GeyserMC](https://geysermc.org)|[Repo]()|[Wiki](https://github.com/GeyserMC/Geyser/wiki/Setup)|[Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)|从基岩版客户端联机到Java版服务器|
 |[BlueMap]()|[Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)|[Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)|[Download](https://github.com/BlueMap-Minecraft/BlueMap/..releases)|3D高清地图插件，core.conf中设置：`accept-download: true`|
 |[ViaBackwards]()|[Repo](https://github.com/ViaVersion/ViaBackwards)|[Wiki]()|[Download](https://www.spigotmc.org/resources/viabackwards.27448/?__cf_chl_jschl_tk__=4c846d2bf0f72327f912d9273405f8b526a948c3-1626613481-0-AS07DKOkezt-pLw_V0m--OhJ_esnDjO-EzIoPP3dEHBNF17W6_a12cOg8n4CfVOecMYYIm0osN7SISWkxdGJQDQtAniiZDyMpYGfLgi8oetDfoMwakv2Pi-0NqzVdngPwBmhOly8VreG6Dpi1BZkRhHgJeAgyRnqZEOsJY-HFcYzTZDi2kFTHVDI95Lpyze4wp4K-oc7LFaivarg57NpuwzX8fZZqvt7UjheKgTtifJQsREcEEHqJhDycdrFfnANXILUWKWHQb1PoE7ahSfzsc9iVwGMFmbvg1PjcqATxNtg4XUajLgePwWlc3hAoUqn_hZqx5opMN2cXIiKMn52QCcBQTgd0CQ2nP_EnHyjZBl698z-OJRIqnkOAVEo-nVyO2hUs9mCMwQY8MQCT48w0cIAsuhmTd1jfNjYIDSl1QNg6ircF4RUneUAXwTmHtPuUw)|使用旧版客户端启动器连接新版本服务端，依赖：[ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/)|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[WorldEdit]()|[Repo]()|[Wiki]()|[Download](https://dev.bukkit.org/projects/worldedit/files)|创世神工具|
+|[WorldGuard]()|[Repo]()|[Wiki]()|[Download](https://dev.bukkit.org/projects/worldguard/files)|领地保护|
+|[Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-17.11480/)|[Repo](https://github.com/Zrips/Residence)|[Wiki]()|[Download](https://zrips.net/Residence/)|领地保护，依赖：[CMILib](https://www.spigotmc.org/resources/cmilib.87610/)|
+|[EssentialsX]()|[Repo]()|[Wiki](https://essentialsx.net/wiki/Home.html)|[Download](https://essentialsx.net/downloads.html)|开服功能命令合集，依赖：[Vault](https://www.spigotmc.org/resources/vault.34315/)|
+|[Vault](https://www.spigotmc.org/resources/vault.34315/)|[Repo](https://github.com/MilkBowl/Vault)|[Wiki]()|[Download]()|玩家金钱系统|
 
-
-20. WorldEdit 创世神工具
-    - [WorldEdit Download](https://dev.bukkit.org/projects/worldedit/files)
-
-21. WorldGuard 领地保护
-    - 【World Guard Download](https://dev.bukkit.org/projects/worldguard/files)
-
-22. Residence 领地保护
-    - [Residence Home Page](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-17.11480/)
-    - [Residence Repo](https://github.com/Zrips/Residence)
-    - [Residence Download](https://zrips.net/Residence/)
-    - [依赖插件CMILib](https://www.spigotmc.org/resources/cmilib.87610/)
-
-23. EssentialsX 开服功能合集
-    - [EssentialsX wiki!](https://essentialsx.net/wiki/Home.html)
-    - [EssentialsX Download](https://essentialsx.net/downloads.html)
-    - [Vault](https://www.spigotmc.org/resources/vault.34315/)
-    - [Vault Repo](https://github.com/MilkBowl/Vault)
-    - 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
-    - 解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
 ## 其它优秀插件
 
 - [一组优秀的插件](http://enginehub.org)
 
-- WorldEdit配置文件中，有开启符号链接的选项，这样可以让区域保存到磁盘功能生效
+## 插件相关问题
 
-## 插件使用和配置说明
+### EssentialsX
+
+由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
+
+解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
+
+### WorldEdit
+
+WorldEdit配置文件中，有开启符号链接的选项，这样可以让区域保存到磁盘功能生效
 
 ### LoginSecurity
 
