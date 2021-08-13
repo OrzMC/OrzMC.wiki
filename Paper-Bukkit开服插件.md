@@ -8,17 +8,11 @@
 |---|---|---|---|---|
 |[LoginSecurity](https://www.spigotmc.org/resources/loginsecurity.19362/)|[Repo](https://github.com/lenis0012/LoginSecurity-2)|[Wiki](https://github.com/lenis0012/LoginSecurity-2/wiki/Commands)|[Download](https://github.com/lenis0012/LoginSecurity-2/releases)|用户登录密码管理|
 |[LuckPerms](https://luckperms.net/)|[Repo](https://github.com/lucko/LuckPerms)|[Wiki](https://luckperms.net/wiki/Home)|[Download](https://luckperms.net/download)|用户权限管理|
-|[GetMeHome]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[GetMeHome](https://dev.bukkit.org/projects/getmehome)|[Repo](https://github.com/chuushi/GetMeHome)|[Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)|[Download](https://github.com/chuushi/GetMeHome/releases)|快速回家|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-
-3. 快速回家插件
-    - [GetMeHome](https://dev.bukkit.org/projects/getmehome): 设置回家指令
-    - [GetMeHome Git Repo](https://github.com/chuushi/GetMeHome/tags)
-    - [GetMeHome Wiki](https://github.com/chuushi/GetMeHome/wiki/Custom-Messages)
-    - [GetMeHome Releases](https://github.com/chuushi/GetMeHome/releases)
 
 4. 皮肤定制插件
     - [SkinsRestorerX Repo](https://github.com/SkinsRestorer/SkinsRestorerX)
