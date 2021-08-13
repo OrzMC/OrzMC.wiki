@@ -13,6 +13,9 @@
 |[Dynmap](https://dev.bukkit.org/projects/dynmap)|[Repo](https://github.com/webbukkit/dynmap)|[Wiki](https://github.com/webbukkit/dynmap/wiki/Commands)|[Download](https://github.com/webbukkit/dynmap/releases)|Web端地图插件|
 |[AnimatedTabList](https://www.curseforge.com/minecraft/bukkit-plugins/animated-tab-tablist)|[Repo]()|[Wiki]()|[Download]()|TabList插件，依赖：[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 
 8. 地图管理
     - [LobbyAPI](https://dev.bukkit.org/projects/lobbyapi)
