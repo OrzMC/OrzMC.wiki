@@ -16,19 +16,19 @@
 |[PlugMan](https://dev.bukkit.org/projects/plugman)|[Repo]()|[Wiki]()|[Download]()|插件管理|
 |[KotlinLoader](https://github.com/steenooo/KotlinLoader)|[Repo]()|[Wiki]()|[Download]()|开发Kotlin插件依赖插件(KotlinLoader)|
 |[PowerCamera](https://svenar.nl/powercamera/)|[Repo](https://github.com/svenar-nl/PowerCamera)|[Wiki]()|[Download]()|视频录制路径规划|
+|[BackOnDeath](https://dev.bukkit.org/projects/back-ondeath)|[Repo]()|[Wiki]()|[Download]()|死亡后快速回到死亡地点|
+|[DeadChest](https://dev.bukkit.org/projects/dead-chest/files)|[Repo]()|[Wiki]()|[Download]()|死亡后物品放入箱子(默认保留5分钟)|
+|[Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)|[Repo](https://github.com/filoghost/HolographicDisplays)|[Wiki](https://filoghost.me/docs/holographic-displays)|[Download]()|设置悬浮标签|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 
-
-12. BackOnDeath死亡后快速回到死亡地点插件
-    - [BackOnDeath Bukkit Page](https://dev.bukkit.org/projects/back-ondeath)
-
-13. DeadChest死亡后物品放入箱子
-    - [DeadChest Bukkit Page](https://dev.bukkit.org/projects/dead-chest/files)
-
-14. Holographic Displays
-    - [Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)
-    - [Holographic Displays Repo](https://github.com/filoghost/HolographicDisplays)
-    - [Holographic Displays Wiki](https://filoghost.me/docs/holographic-displays)
 
 15. ImageMap地图上显示图片插件
     - [ImageMap Repo](https://github.com/SydMontague/ImageMaps)
