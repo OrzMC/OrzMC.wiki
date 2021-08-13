@@ -20,29 +20,15 @@
 |[DeadChest](https://dev.bukkit.org/projects/dead-chest/files)|[Repo]()|[Wiki]()|[Download]()|死亡后物品放入箱子(默认保留5分钟)|
 |[Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)|[Repo](https://github.com/filoghost/HolographicDisplays)|[Wiki](https://filoghost.me/docs/holographic-displays)|[Download]()|设置悬浮标签|
 |[ImageMap](https://dev.bukkit.org/projects/imagemaps/files)|[Repo](https://github.com/SydMontague/ImageMaps)|[Wiki]()|[Download]()|地图上显示图片|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
+|[DragonTravel](https://dev.bukkit.org/projects/dragontravel)|[Repo](https://github.com/Phiwa/DragonTravel)|[Wiki]()|[Download]()|骑在龙背上飞行|
+|[GeyserMC](https://geysermc.org)|[Repo]()|[Wiki](https://github.com/GeyserMC/Geyser/wiki/Setup)|[Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)|从基岩版客户端联机到Java版服务器|
+|[BlueMap]()|[Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)|[Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)|[Download](https://github.com/BlueMap-Minecraft/BlueMap/..releases)|3D高清地图插件，core.conf中设置：`accept-download: true`|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 
-16. 骑在龙背上飞行DragonTravel
-    - [DragonTravel Bukkit Page](https://dev.bukkit.org/projects/dragontravel)
-    - [DragonTravel Repo](https://github.com/Phiwa/DragonTravel)
-
-17. GeyserMC 从基岩版客户端联机到Java版服务器插件
-    - [WebSite](https://geysermc.org)
-    - [Setup Tutorial](https://github.com/GeyserMC/Geyser/wiki/Setup)
-    - [Download](https://ci.nukkitx.com/job/GeyserMC/job/Geyser/job/master/)
-
-18. 3D高清地图插件
-    - [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki)
-    - [BlueMap Repo](https://github.com/BlueMap-Minecraft/BlueMap.git)
-    - [BlueMap Releases](https://github.com/BlueMap-Minecraft/BlueMap/..releases)
-    - core.conf中设置：`accept-download: true`
 
 19. ViaBackwards插件，可使用旧版客户端启动器连接新版本服务端
     - [依赖ViaVersion安装](https://www.spigotmc.org/resources/viaversion.19254/)
