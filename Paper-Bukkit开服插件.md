@@ -19,6 +19,7 @@
 |[BackOnDeath](https://dev.bukkit.org/projects/back-ondeath)|[Repo]()|[Wiki]()|[Download]()|死亡后快速回到死亡地点|
 |[DeadChest](https://dev.bukkit.org/projects/dead-chest/files)|[Repo]()|[Wiki]()|[Download]()|死亡后物品放入箱子(默认保留5分钟)|
 |[Holographic Displays](https://dev.bukkit.org/projects/holographic-displays/files)|[Repo](https://github.com/filoghost/HolographicDisplays)|[Wiki](https://filoghost.me/docs/holographic-displays)|[Download]()|设置悬浮标签|
+|[ImageMap](https://dev.bukkit.org/projects/imagemaps/files)|[Repo](https://github.com/SydMontague/ImageMaps)|[Wiki]()|[Download]()|地图上显示图片|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
@@ -27,12 +28,6 @@
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
 |[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-|[Name]()|[Repo]()|[Wiki]()|[Download]()|具体用途|
-
-
-15. ImageMap地图上显示图片插件
-    - [ImageMap Repo](https://github.com/SydMontague/ImageMaps)
-    - [ImageMap Bukkit Page](https://dev.bukkit.org/projects/imagemaps/files)
 
 16. 骑在龙背上飞行DragonTravel
     - [DragonTravel Bukkit Page](https://dev.bukkit.org/projects/dragontravel)
