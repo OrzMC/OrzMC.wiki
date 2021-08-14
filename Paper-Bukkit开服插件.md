@@ -27,7 +27,7 @@
 |[WorldEdit]()|[Repo]()|[Wiki]()|[Download](https://dev.bukkit.org/projects/worldedit/files)|创世神工具|
 |[WorldGuard]()|[Repo]()|[Wiki]()|[Download](https://dev.bukkit.org/projects/worldguard/files)|领地保护|
 |[Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-17.11480/)|[Repo](https://github.com/Zrips/Residence)|[Wiki]()|[Download](https://zrips.net/Residence/)|领地保护，依赖：[CMILib](https://www.spigotmc.org/resources/cmilib.87610/)|
-|[EssentialsX]()|[Repo]()|[Wiki](https://essentialsx.net/wiki/Home.html)|[Download](https://essentialsx.net/downloads.html)|开服功能命令合集，依赖：[Vault](https://www.spigotmc.org/resources/vault.34315/)|
+|[EssentialsX](https://essentialsx.net)|[Repo](https://github.com/EssentialsX/Essentials)|[Wiki](https://essentialsx.net/wiki/Home.html)|[Download](https://essentialsx.net/downloads.html)|开服功能命令合集，依赖：[Vault](https://www.spigotmc.org/resources/vault.34315/)|
 |[Vault](https://www.spigotmc.org/resources/vault.34315/)|[Repo](https://github.com/MilkBowl/Vault)|[Wiki]()|[Download]()|玩家金钱系统|
 
 ## 其它优秀插件
@@ -40,7 +40,9 @@
 
 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
 
-解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
+命令方块中的解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
+
+https://discord.com/channels/390942438061113344/391079761285480449/806248874230546432
 
 ### WorldEdit
 
