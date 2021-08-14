@@ -40,8 +40,6 @@
 
 由于目前tp指令被Essentials覆盖，无法配合命令方法使用，主要是因为tp不能识别目标选择器: @a @e @r @s @p, 如果地图没有开启命令方块，可以使用这个插件扩展命令。
 
-- 使用[Command Hook](https://www.spigotmc.org/resources/commandhook.61415/)插件
-
 命令方块中的解决办法：在文件`commands.yml`中修改为: `command-block-overrides: ['*']`, 目的是让加了Essentials插件的服务器，命令方块中输入的指令全部使用Mojang提供的原始指令，还不使用Essentials覆盖过的指令。
 
 ### WorldEdit
