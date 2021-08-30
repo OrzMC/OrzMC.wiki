@@ -102,9 +102,9 @@ ubuntu@i-5cb0pf56:~/qqbot$ tree . -L 1
 
 - [WebMC Repo](https://github.com/michaljaz/webmc)
 
-- WebSocket转TCP服务搭建
-
 - [Prismarine-web-client](https://github.com/PrismarineJS/prismarine-web-client.git)
+
+- [WebSocket转TCP服务搭建](http://www.majianwei.com/archives/6400)
 
 ### 服务器Web管理面板(目前不适配本服务器，不采用)
 
