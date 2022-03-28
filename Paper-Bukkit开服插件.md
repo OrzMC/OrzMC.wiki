@@ -29,6 +29,7 @@
 |[Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-17.11480/)|[Repo](https://github.com/Zrips/Residence)|[Wiki]()|[Download](https://zrips.net/Residence/)|领地保护，依赖：[CMILib](https://www.spigotmc.org/resources/cmilib.87610/)|
 |[EssentialsX](https://essentialsx.net)|[Repo](https://github.com/EssentialsX/Essentials)|[Wiki](https://essentialsx.net/wiki/Home.html)|[Download](https://essentialsx.net/downloads.html)|开服功能命令合集，依赖：[Vault](https://www.spigotmc.org/resources/vault.34315/)|
 |[Vault](https://www.spigotmc.org/resources/vault.34315/)|[Repo](https://github.com/MilkBowl/Vault)|[Wiki]()|[Download]()|玩家金钱系统|
+|[Grief Prevention](https://dev.bukkit.org/projects/grief-prevention)|[Repo](https://github.com/TechFortress/GriefPrevention)|[Wiki](https://docs.griefprevention.com/)|[Download](https://dev.bukkit.org/projects/grief-prevention/files/latest)|防止服务器悲剧发生|
 
 ## 其它优秀插件
 
