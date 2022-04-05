@@ -21,3 +21,4 @@
 - [Minecraft中文论坛](https://www.mcbbs.net)
 - [OPQ群管机器人开发](https://docs.opqbot.com/guide/manual.html)
 - [Modrinth](https://modrinth.com/mods)
+- [MOTD Creator](https://mctools.org/motd-creator)
