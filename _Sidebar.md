@@ -20,8 +20,5 @@
 ### 基岩版
 - [基岩版开服](基岩版开服)
 
-## PaperMC插件开发
-- [插件开发Blog](http://minecraft.jokerhub.cn/dev/)
-
 ## 资源
 - [Minecraft相关资源](Minecraft相关资源)
